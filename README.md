@@ -8,13 +8,13 @@ El laboratorio abierto de herramientas gratuitas de fútbol para hinchas y strea
 
 ## Módulos activos y roadmap
 
-| Ruta | Módulo | Estado |
-| --- | --- | --- |
-| `/pe/playoffs` | Evolución Liga 1 Perú 2026, llaves de playoffs y probabilidades (Real vs Hipotético Cristal) + Modo OBS | Activo |
-| `/pe/calculadora` | Calculadora interactiva de fechas, Acumulado y descuentos FPF | Próximamente |
-| `/pe/vs` | Comparador cara a cara Club vs Selección exportable a PNG para X | Próximamente |
-| `/pe/altura` | Radar de historiales por estadio y altura | Próximamente |
-| `/pe/test` | Motor JSON-driven de tests virales de fútbol | Próximamente |
+| Ruta              | Módulo                                                                                                  | Estado       |
+| ----------------- | ------------------------------------------------------------------------------------------------------- | ------------ |
+| `/pe/playoffs`    | Evolución Liga 1 Perú 2026, llaves de playoffs y probabilidades (Real vs Hipotético Cristal) + Modo OBS | Activo       |
+| `/pe/calculadora` | Calculadora interactiva de fechas, Acumulado y descuentos FPF                                           | Próximamente |
+| `/pe/vs`          | Comparador cara a cara Club vs Selección exportable a PNG para X                                        | Próximamente |
+| `/pe/altura`      | Radar de historiales por estadio y altura                                                               | Próximamente |
+| `/pe/test`        | Motor JSON-driven de tests virales de fútbol                                                            | Próximamente |
 
 ## Cómo contribuir tu liga (AR, CO, CL, MX, CONMEBOL)
 

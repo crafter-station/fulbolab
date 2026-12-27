@@ -64,7 +64,10 @@ body {
   background-color: var(--c-ink);
   color: var(--c-chalk);
   font-family:
-    var(--font-geist), -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+    var(--font-geist),
+    -apple-system,
+    BlinkMacSystemFont,
+    "Helvetica Neue",
     sans-serif;
   font-feature-settings: "ss01", "cv11";
   overflow-x: hidden;
